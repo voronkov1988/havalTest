@@ -1,0 +1,222 @@
+@media (max-width: 1100px) {
+    .burger-menu {
+        position: fixed;
+        top: 20px;
+        display: flex;
+    }
+    .burger-menu span {
+        background-color: silver;
+    }
+
+    .nav-lists {
+        position: fixed;
+        top: 0;
+        left: -100%;
+        width: 80%;
+        max-width: 320px;
+        height: 100vh;
+        background-color: #000;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        padding: 80px 30px 30px;
+        transition: left 0.3s ease;
+        z-index: 1000;
+        overflow-y: auto;
+        gap: 30px;
+    }
+
+    .nav-lists.nav-open {
+        left: 0;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        gap: 20px;
+        width: 100%;
+    }
+
+    .nav-list li a {
+        font-size: 1.1rem;
+    }
+
+    body.menu-open {
+        overflow: hidden;
+    }
+}
+
+@media (max-width: 950px) {
+    .cars-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .card-wrapper {
+        padding: 24px 16px;
+    }
+
+    .car-photo-swiper {
+        height: 280px;
+    }
+
+    .swiper-pagination-bullet {
+        width: 22px;
+        height: 22px;
+    }
+
+    .swiper-pagination-bullet-active {
+        transform: scale(1.1);
+        border-width: 4px;
+    }
+
+    .car-title {
+        font-size: 1.3rem;
+    }
+
+    .card-top {
+        padding: 16px 16px 8px 16px;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .pencilBtn {
+        flex-direction: row;
+    }
+
+    .discount {
+        font-size: 1rem;
+        padding: 0 16px;
+    }
+
+    .benefits-list {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .benefits-list li {
+        margin-bottom: 8px;
+    }
+
+    .action-buttons button {
+        padding: 16px 0;
+        font-size: 0.8rem;
+    }
+
+    .timer-block {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .timer p {
+        font-size: 0.9rem;
+    }
+
+    .fixBtn {
+        text-align: center;
+    }
+    .hero {
+        min-height: 500px;
+        background-position: center 40%;
+    }
+
+    .hero-content {
+        margin-top: 40px;
+        padding: 0 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 1.8rem;
+    }
+
+    .top-bar .container {
+        flex-direction: column;
+        gap: 10px;
+        justify-content: flex-start;
+    }
+
+    .tel, .address {
+        flex: 1;
+        justify-content: center;
+    }
+
+    .address div span:last-child {
+        font-size: 0.7rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .fixBtn {
+        letter-spacing: 0;
+        text-transform: none;
+    }
+    .car-photo-swiper {
+        height: 240px;
+    }
+
+    .swiper-pagination-bullet {
+        width: 18px;
+        height: 18px;
+        margin: 0 4px;
+    }
+
+    .card-wrapper {
+        padding: 20px 12px;
+    }
+
+    .car-title {
+        font-size: 1.2rem;
+    }
+
+    .discount {
+        font-size: 0.9rem;
+    }
+
+    .benefits-list li {
+        font-size: 0.7rem;
+        gap: 8px;
+    }
+
+    .benefitImg-wrapper {
+        width: 24px;
+        height: 24px;
+    }
+
+    .action-buttons button {
+        padding: 12px 0;
+        font-size: 0.75rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .burger-menu {
+        display: flex;
+    }
+    .nav-lists {
+        position: fixed;
+        top: 0;
+        left: -100%;
+        width: 80%;
+        max-width: 320px;
+        height: 100vh;
+        background-color: #000;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        padding: 80px 30px 30px;
+        transition: left 0.3s ease;
+        z-index: 1000;
+        overflow-y: auto;
+        gap: 30px;
+    }
+    .nav-lists.nav-open {
+        left: 0;
+    }
+    .nav-list {
+        flex-direction: column;
+        gap: 20px;
+        width: 100%;
+    }
+    body.menu-open {
+        overflow: hidden;
+    }
+}
